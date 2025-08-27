@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Pomodoro Timer</title>
+</head>
+
+<body>
+    <div class="container">
+
+
+
+        <div class="title">
+            <h1>⏱️ Timer Pomodoro</h1>
+            <p><em>Controle de tempo e pausar nos estudos</em></p>
+        </div>
+        <div class="sobrePomodoro">
+            <h2>Sobre o Pomodoro</h2>
+            <p>O pomodoro timer funciona através de blocos de trabalho focado de 20 minutos (chamados "pomodoros"),
+                alternados com pausas curtas de 5 minutos, e uma pausa mais longa a cada quatro ciclos.</p>
+            <p>A técnica ajuda a melhorar o foco, minimizar distrações, combater a fadiga mental e aumentar a motivação
+                ao
+                dividir tarefas grandes em intervalos menores e controláveis.</p>
+        </div>
+        <div class="cronometro-title">
+            <h2>Temporizador Pomodoro</h2>
+        </div>
+        <div class="timer" id="timer">--:--</div>
+
+        <!-- Barra de progresso -->
+        <div class="progress-bar">
+            <div class="progress" id="progress"></div>
+        </div>
+        <form id="formTime">
+            <input type="number" id="timerInsert" placeholder="Digite minutos" min="1" max="120">
+            <button type="submit" id="submit">Definir</button>
+        </form>
+
+        <div class="button">
+            <button type="button" id="start">▶ Iniciar</button>
+            <button type="button" id="stop">⏸ Pausar</button>
+            <button type="button" id="reset">🔄 Resetar</button>
+        </div>
+
+        <footer>
+            <p>⏱️ Pomodoro Timer - Feito por Lucas Brandão para ajudar nos estudos</p>
+        </footer>
+
+    </div>
+
+</body>
+
+<script src="index.js"></script>
+
+</html>
